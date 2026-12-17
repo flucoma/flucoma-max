@@ -138,7 +138,7 @@
 									"numinlets" : 1,
 									"numoutlets" : 0,
 									"patching_rect" : [ 219.0, 390.0, 487.0, 36.0 ],
-									"text" : "The mean values of the last 15 MFCC frames. The changes are much smoother because the mean of the last 15 frames is being taken instead of the raw values."
+									"text" : "The mean values of the last 99 MFCC frames. The changes are much smoother because the mean of the last 99 frames is being taken instead of the raw values."
 								}
 
 							}
@@ -216,7 +216,7 @@
 									"numoutlets" : 3,
 									"outlettype" : [ "", "", "" ],
 									"patching_rect" : [ 20.0, 340.0, 155.0, 23.0 ],
-									"text" : "fluid.stats 20 @history 15"
+									"text" : "fluid.stats 20 @history 99"
 								}
 
 							}
